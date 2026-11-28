@@ -70,5 +70,5 @@ A ideia por trás de quase todos virou poucas linhas de regra no meu arquivo de 
 
 | Projeto | Issue | Resposta |
 |---|---|---|
-| Impeccable | (link quando aberta) | (aguardando) |
-| Context Mode | (link quando aberta) | (aguardando) |
+| Impeccable | [pbakaus/impeccable#1703](https://github.com/pbakaus/impeccable/issues/1703), aberta em 27/11/2026 | (aguardando) |
+| Context Mode | [mksglu/context-mode#1426](https://github.com/mksglu/context-mode/issues/1426), aberta em 27/11/2026 | (aguardando) |
