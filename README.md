@@ -60,7 +60,7 @@ O README abre com "99,4% de bytes economizados" na saída das ferramentas ([READ
 | Plugin grátis, v2 | 2,2% a mais (sem diferença clara) |
 | Gateway (serviço pago) | 24,5% a menos |
 
-As linhas do Gateway são de outra data e de outra versão do Claude Code, e o autor avisa isso ([L11](https://github.com/mksglu/context-mode/blob/ab4fdc57b93e93991012e2c3196102feaec3972e/bench/evidence/gateway/README.md?plain=1#L11)). Mérito do autor: o teste foi registrado antes de rodar e todos os resultados estão publicados, inclusive os ruins. O ponto é só onde cada número aparece: quem lê a capa entende economia, e o resultado de custo fica numa pasta de benchmark.
+As linhas do Gateway são de outra data e de outra versão do Claude Code, e o autor avisa isso ([L11](https://github.com/mksglu/context-mode/blob/ab4fdc57b93e93991012e2c3196102feaec3972e/bench/evidence/gateway/README.md?plain=1#L11)). Mérito do autor: o teste foi registrado antes de rodar e todos os resultados estão publicados, inclusive os ruins. O ponto é só onde cada número aparece: a frase da capa é precisa (fala de bytes), mas quem procura economia de dinheiro precisa ir até a pasta de benchmark para ver o custo.
 
 ## O que eu aproveitei sem instalar nada
 
@@ -71,4 +71,4 @@ A ideia por trás de quase todos virou poucas linhas de regra no meu arquivo de 
 | Projeto | Issue | Resposta |
 |---|---|---|
 | Impeccable | [pbakaus/impeccable#1703](https://github.com/pbakaus/impeccable/issues/1703), aberta em 27/11/2026 | (aguardando) |
-| Context Mode | [mksglu/context-mode#1426](https://github.com/mksglu/context-mode/issues/1426), aberta em 27/11/2026 | (aguardando) |
+| Context Mode | [mksglu/context-mode#1426](https://github.com/mksglu/context-mode/issues/1426), aberta em 27/11/2026 | Respondeu em 28/11/2026 e fechou a issue. Explicou que os 99,4% medem os bytes que chegam ao contexto, não o custo, e que a frase do README já diz isso. Confirmou que em tarefas curtas o plugin grátis v2 economizou 17% na busca de código e empatou nas outras cinco, e que a economia em toda tarefa é a do Gateway, o serviço pago. Manteve o README como está. |
