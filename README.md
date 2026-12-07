@@ -50,6 +50,8 @@ No modo ao vivo, o botão "Apply" manda as edições de texto para o agente. No 
 
 O comportamento está documentado ([README L72](https://github.com/pbakaus/impeccable/blob/2fc5e1459efbbf06d92c7306517c286bf12490cf/README.md?plain=1#L72)) e dá para mudar com `IMPECCABLE_LIVE_COPY_AGENT=chat` ou `off`. O ponto é o padrão: quem não lê o README até essa linha roda um agente com acesso ao próprio ambiente e sem nenhuma aprovação, com o HTML e o texto da página dentro do prompt.
 
+**Atualização de 07/12/2026: corrigido na versão 4.13.2.** O Apply não abre mais nenhuma CLI de agente sozinho. Para quem já tem o Impeccable instalado: `npx impeccable update`. Detalhes em [Respostas dos autores](#respostas-dos-autores).
+
 ### 2. Context Mode: a métrica da capa e o custo medem coisas diferentes
 
 O README abre com "99,4% de bytes economizados" na saída das ferramentas ([README L29](https://github.com/mksglu/context-mode/blob/ab4fdc57b93e93991012e2c3196102feaec3972e/README.md?plain=1#L29)). O teste de custo do próprio autor, em seis tarefas curtas, mostra outra coisa ([bench/evidence/gateway/README.md L3](https://github.com/mksglu/context-mode/blob/ab4fdc57b93e93991012e2c3196102feaec3972e/bench/evidence/gateway/README.md?plain=1#L3)):
@@ -70,5 +72,5 @@ A ideia por trás de quase todos virou poucas linhas de regra no meu arquivo de 
 
 | Projeto | Issue | Resposta |
 |---|---|---|
-| Impeccable | [pbakaus/impeccable#1703](https://github.com/pbakaus/impeccable/issues/1703), aberta em 27/11/2026 | (aguardando) |
+| Impeccable | [pbakaus/impeccable#1703](https://github.com/pbakaus/impeccable/issues/1703), aberta em 27/11/2026 | Respondeu em 01/12/2026: concordou que esse caminho alternativo não deveria existir. No mesmo dia, o [PR #1740](https://github.com/pbakaus/impeccable/pull/1740) impediu a execução sem sandbox e sem aprovação, e outra issue ([#1744](https://github.com/pbakaus/impeccable/issues/1744)) foi aberta para avisar na página quando o Apply usa um agente em segundo plano. Em 07/12/2026 saiu a versão 4.13.2 ([#1753](https://github.com/pbakaus/impeccable/pull/1753)): o Apply não abre mais o Codex nem o Claude por conta própria. Envia as edições só para o agente do chat e, se nenhum estiver conectado, pede para iniciar um. Issue fechada. |
 | Context Mode | [mksglu/context-mode#1426](https://github.com/mksglu/context-mode/issues/1426), aberta em 27/11/2026 | Respondeu em 28/11/2026 e fechou a issue. Explicou que os 99,4% medem os bytes que chegam ao contexto, não o custo, e que a frase do README já diz isso. Confirmou que em tarefas curtas o plugin grátis v2 economizou 17% na busca de código e empatou nas outras cinco, e que a economia em toda tarefa é a do Gateway, o serviço pago. Manteve o README como está. |
